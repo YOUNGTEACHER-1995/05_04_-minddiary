@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #f48fb1;
+  --secondary-color: #fce4ec;
+  --text-color: #4a4a4a;
+  --bg-color: #fff8f5;
+  --card-bg: rgba(255, 255, 255, 0.88);
+  --glass-shadow: 0 10px 40px 0 rgba(230, 190, 190, 0.4);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background-color: var(--bg-color);
+  /* 따뜻한 그라데이션 배경 */
+  background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+  background: radial-gradient(circle at top left, #fff0f5 0%, #ffe4e1 100%);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
